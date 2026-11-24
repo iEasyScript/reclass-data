@@ -1,7 +1,7 @@
 {
   "revision": 951,
   "source": "content.runescape.com cache index 67 archive 61",
-  "date": "2026-10-19",
+  "date": "2026-11-17",
   "entries": {
     "0": "lastcastspell",
     "2": "magre_basevar",
@@ -10896,6 +10896,13 @@
     "13751": "mtx162_var",
     "13752": "mtxmgt_unlock_bitset_78",
     "13753": "mtx_pets_menagerie_12",
-    "13754": "championships_shop_bits"
+    "13754": "championships_shop_bits",
+    "13755": "fenmoor_fletching_totem_4",
+    "13756": "construction_house_furniture_recipe_unlocks_3",
+    "13757": "login_new_player",
+    "13758": "blood_knight_boss_varp_2",
+    "13759": "mtxmgt_unlock_bitset_79",
+    "13760": "stalker_boss_npc_uid",
+    "13761": "combat_mastery_speed_varp_6"
   }
 }

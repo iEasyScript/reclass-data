@@ -1,7 +1,7 @@
 {
   "revision": 951,
   "source": "content.runescape.com cache index 67 archive 35",
-  "date": "2026-10-19",
+  "date": "2026-11-17",
   "entries": {
     "0": "hans",
     "1": "man",
@@ -15641,7 +15641,14 @@
     "15635": "lore_ss_ice_strykewyrm_mound",
     "15636": "poh_ss_aquanite",
     "15637": "poh_ss_ice_strykewyrm",
+    "15638": "linbog_mushroom_seller",
+    "15639": "mtx164_abyssal_crabbe_pet",
+    "15640": "mtx164_abyssal_crabbe_pet_poh",
     "15641": "mtx_batch1_banner_npc",
+    "15642": "mtx164_infernal_archie_pet",
+    "15643": "mtx164_infernal_archie_pet_poh",
+    "15644": "mtx164_beekeeper_brains_pet",
+    "15645": "mtx164_beekeeper_brains_pet_poh",
     "15661": "wof13_beachball",
     "15662": "wof13_beachball_of_fire",
     "15663": "peng_pow_teddy_sub",

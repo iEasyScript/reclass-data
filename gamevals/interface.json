@@ -1,7 +1,7 @@
 {
   "revision": 951,
   "source": "content.runescape.com cache index 67 archive 24",
-  "date": "2026-10-19",
+  "date": "2026-11-17",
   "entries": {
     "0": "100guide_eggs_overlay",
     "1": "100guide_flour_overlay",
@@ -1248,7 +1248,6 @@
     "1242": "death_survey",
     "1243": "enriched_chamber",
     "1244": "quest_complete_interface_new",
-    "1245": "dxp_token_info",
     "1246": "tzhaar2_egg_overlay",
     "1247": "tzhaar2_egg_side",
     "1248": "interface_early_bird",

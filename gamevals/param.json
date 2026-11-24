@@ -1,7 +1,7 @@
 {
   "revision": 951,
   "source": "content.runescape.com cache index 67 archive 37",
-  "date": "2026-10-19",
+  "date": "2026-11-17",
   "entries": {
     "0": "stabattack",
     "1": "slashattack",
@@ -1236,6 +1236,7 @@
     "2521": "magic_supplies_law_runes",
     "2522": "poh_cost_overridetext",
     "2524": "potion_generic_name",
+    "2526": "marketplace_preview_furniture_anim",
     "2531": "mtxmgt_category",
     "2532": "mtxmgt_subcat",
     "2533": "mtxmgt_name",

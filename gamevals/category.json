@@ -1,7 +1,7 @@
 {
   "revision": 951,
   "source": "content.runescape.com cache index 67 archive 9",
-  "date": "2026-10-19",
+  "date": "2026-11-17",
   "entries": {
     "0": "gloves",
     "1": "weapon_staff",
@@ -5878,6 +5878,7 @@
     "5872": "championships_rock_empty",
     "5873": "championships_rock",
     "5874": "championships_controller",
-    "5875": "championships_farming_controller"
+    "5875": "championships_farming_controller",
+    "5876": "mtx163_arcane_scholar_outfit"
   }
 }

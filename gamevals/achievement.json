@@ -1,7 +1,7 @@
 {
   "revision": 951,
   "source": "content.runescape.com cache index 67 archive 89",
-  "date": "2026-10-19",
+  "date": "2026-11-17",
   "entries": {
     "1": "cheevo_all_quests",
     "2": "quest_cooks_assistant",
@@ -5027,6 +5027,11 @@
     "5116": "cheevo_blood_knight_boss_enrage_iv",
     "5117": "cheevo_blood_knight_boss_enrage_v",
     "5118": "itemlog_bosses_blood_knight_boss",
-    "5119": "quest_tut6"
+    "5119": "quest_tut6",
+    "5120": "cheevo_stalker_boss_speed_easy",
+    "5121": "cheevo_stalker_boss_speed_medium",
+    "5122": "cheevo_stalker_boss_mechanical_no_hit_area_denial",
+    "5123": "cheevo_stalker_boss_mechanical_no_stun",
+    "5124": "cheevo_stalker_boss_mechanical_resolve_minions"
   }
 }
