@@ -1,7 +1,7 @@
 {
-  "revision": 951,
+  "revision": 952,
   "source": "content.runescape.com cache index 67 archive 5",
-  "date": "2026-11-17",
+  "date": "2026-12-02",
   "entries": {
     "0": "human_climbing",
     "1": "human_1",
@@ -2561,6 +2561,22 @@
     "2555": "mtx_scimitar_bas",
     "2556": "mtx_crossbow_bas",
     "2557": "mtx_achievement_banner_2012",
+    "2558": "dragon_hatchling",
+    "2559": "bat_standard_large",
+    "2560": "domestic_cat_scaled_down",
+    "2561": "domestic_cat_titanic_front",
+    "2562": "domestic_cat_titanic_rear",
+    "2563": "domestic_cat_sleeping",
+    "2564": "dragon_boss_vorkath_tut_island_custcene",
+    "2565": "dragon_adult_elvarg_pet",
+    "2566": "human_skeleton_sitting",
+    "2567": "human_skeleton_sitting_floor",
+    "2568": "human_zombie_combat_armed",
+    "2569": "imp_2023_armed",
+    "2570": "lotg_high_priest_ready_26_update",
+    "2571": "ra4_dwarf_mining_lfm_2",
+    "2572": "ra4_dwarf_mining_lfm_3",
+    "2573": "ra4_dwarf_mining_lfm_4",
     "2574": "mtx_dh_sword_bas",
     "2575": "wof13_player_water_balloon",
     "2576": "wof13_beachball",
@@ -4937,6 +4953,11 @@
     "4947": "championships_gnome_runner",
     "4948": "championships_werewolf_runner",
     "4949": "championships_human_runner",
-    "4950": "championships_detour_bowman"
+    "4950": "championships_detour_bowman",
+    "4951": "ra4_dwarf_mining_lfm_5",
+    "4952": "ra4_dwarf_mining_lfm_6",
+    "4953": "vampire_slayer_qip_count_draynor_remaster",
+    "4954": "wolf_dire",
+    "4955": "wolf_juvenile_dire"
   }
 }
