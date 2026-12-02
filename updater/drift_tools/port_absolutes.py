@@ -38,6 +38,8 @@ DATA_REACH = 0x1000
 FUNCTION_REACH = 0x20000
 MAJORITY = 0.9
 STUB_WINDOW = 0x4000
+# Engine count() values that happen to exceed IMAGE_MIN; porting one as an address corrupts it.
+NOT_ADDRESSES = {"OComponentKind.CHILD_VECTOR_KINDS"}
 
 
 def hexval(text):
@@ -253,7 +255,7 @@ def main():
             if not isinstance(raw, str) or raw.startswith("-"):
                 continue
             value = hexval(raw)
-            if group not in ABSOLUTE and value < IMAGE_MIN:
+            if group not in ABSOLUTE and (value < IMAGE_MIN or f"{group}.{field}" in NOT_ADDRESSES):
                 continue
             result, problem = porter.port(symbol(entry, f"{group}.{field}"), value, code=group in CODE)
             if problem:

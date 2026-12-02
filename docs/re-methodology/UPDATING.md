@@ -229,6 +229,32 @@ layouts all grew, so most carried values in those structs were wrong while every
   `UNKNOWN_<op>` until it is verified for this build. Declaration-order carry is a hypothesis, and the tick-end packet
   in particular sits among several empty packets: confirm it from a live capture (an empty packet once per 600 ms).
 
+## 9. A major bump can be a small one (learned on 951-4 -> 952-4)
+
+A new major number re-scrambles the protocol, but the code around it may barely move. At 952 about 16,000 functions
+still paired by identical shape and only one table struct moved (the Vulkan swapchain object, see below), so the sub-revision path (`port_absolutes.py`,
+then `final_drift.py` and `build_table.py`) ported almost everything. What did change was the code that touches packet
+bytes: the click senders, the per-tick flush, the stat update, the region rebuild handler and, on Linux, several
+doAction handlers. Expect those to need hand recovery on every major, and confirm each with two methods.
+
+- **Not every large value is an address.** `port_absolutes.py` treats any struct-object value above `IMAGE_MIN` as
+  image-relative. A `count()` value can exceed it (the component-kind bitmask does), and porting it as an address
+  corrupts it silently. Such fields go in the tool's `NOT_ADDRESSES` set.
+- **A minority vote that shifts in step is another struct.** When a field's votes split, list every offset that moved
+  by the minority's amount and find the object those reads go through. If no table field lives in it, the field is
+  unchanged.
+- **A Linux virtual method has no code reference.** In the PIE build a vtable slot is filled at load from a
+  relocation whose addend is the function. Search `.rela.dyn` for the old function's address, read the record's
+  offset to get the slot, map the vtable by data votes or by a neighbouring slot's function, and read the same slot's
+  relocation in the new build.
+- **A generic small offset proves nothing about one struct.** Struct verdicts pool every paired read at an offset,
+  so a field at a common offset (the first few hundred bytes) wins its vote from unrelated objects even after it
+  moved. The swapchain extent did exactly that: hundreds of votes kept the old offset, one vote showed the move,
+  and the overlay received garbage. For a field whose struct has few readers, compare its own reader in both builds
+  rather than trusting the vote.
+- **Windows renderers cross-check each other.** A function recovered by hand on Vulkan should have exactly the same
+  masked shape at its OpenGL candidate; that is a second, independent confirmation.
+
 ## Adding a new auto-detected offset
 
 Edit `re-resources/updater/anchor_registry.json`: add an anchor entry (id, target object/field, the
