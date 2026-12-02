@@ -1,0 +1,5 @@
+2026-12-02 13:31:02 INFO  RS3FunctionShapes.java> function shapes: 44715 -> C:\Users\leigh\Desktop\Project X\reclass-data\updater\drift_952-4\function_shapes_rs2client.exe.952-4-vk.tsv  
+2026-12-02 13:32:01 INFO  RS3DisplacementVotes.java> unique shapes: old=16499 new=16565  
+2026-12-02 13:32:36 INFO  RS3DisplacementVotes.java> function pairs: 16085  
+2026-12-02 13:32:36 INFO  RS3DisplacementVotes.java> address votes: 57314 distinct old->new data and call targets  
+2026-12-02 13:32:36 INFO  RS3DisplacementVotes.java> votes: 4760 distinct old->new displacement pairs -> C:\Users\leigh\Desktop\Project X\reclass-data\updater\drift_952-4  

@@ -1,0 +1,2154 @@
+{
+  "CLIENT": [
+    {
+      "entry": "0x01e91b60",
+      "name": "IF_DROPDOWN_SELECT",
+      "opcode": 128,
+      "size": 11
+    },
+    {
+      "entry": "0x01ec0140",
+      "name": "UNKNOWN_131",
+      "opcode": 131,
+      "size": 14
+    },
+    {
+      "entry": "0x01ec0150",
+      "name": "UNKNOWN_149",
+      "opcode": 130,
+      "size": 9
+    },
+    {
+      "entry": "0x01ec0160",
+      "name": "UNKNOWN_129",
+      "opcode": 129,
+      "size": 1
+    },
+    {
+      "entry": "0x01ec0170",
+      "name": "UNKNOWN_127",
+      "opcode": 127,
+      "size": 9
+    },
+    {
+      "entry": "0x01ec0180",
+      "name": "UNKNOWN_126",
+      "opcode": 126,
+      "size": 9
+    },
+    {
+      "entry": "0x01ec0190",
+      "name": "UNKNOWN_125",
+      "opcode": 125,
+      "size": 8
+    },
+    {
+      "entry": "0x01ec01a0",
+      "name": "UNKNOWN_124",
+      "opcode": 124,
+      "size": 0
+    },
+    {
+      "entry": "0x01ec01b0",
+      "name": "UNKNOWN_129",
+      "opcode": 123,
+      "size": 4
+    },
+    {
+      "entry": "0x01ec01c0",
+      "name": "UNKNOWN_122",
+      "opcode": 122,
+      "size": 4
+    },
+    {
+      "entry": "0x01ec01d0",
+      "name": "UNKNOWN_148",
+      "opcode": 121,
+      "size": -1
+    },
+    {
+      "entry": "0x01ec01e0",
+      "name": "UNKNOWN_124",
+      "opcode": 120,
+      "size": 4
+    },
+    {
+      "entry": "0x01ec01f0",
+      "name": "UNKNOWN_120",
+      "opcode": 119,
+      "size": 3
+    },
+    {
+      "entry": "0x01ec0200",
+      "name": "UNKNOWN_136",
+      "opcode": 118,
+      "size": -1
+    },
+    {
+      "entry": "0x01ec0210",
+      "name": "UNKNOWN_108",
+      "opcode": 117,
+      "size": 3
+    },
+    {
+      "entry": "0x01ec0220",
+      "name": "OPPLAYER1",
+      "opcode": 116,
+      "size": 3
+    },
+    {
+      "entry": "0x01ec0230",
+      "name": "UNKNOWN_115",
+      "opcode": 115,
+      "size": 3
+    },
+    {
+      "entry": "0x01ec0240",
+      "name": "UNKNOWN_114",
+      "opcode": 114,
+      "size": 22
+    },
+    {
+      "entry": "0x01ec0250",
+      "name": "UNKNOWN_105",
+      "opcode": 113,
+      "size": -2
+    },
+    {
+      "entry": "0x01ec0260",
+      "name": "UNKNOWN_112",
+      "opcode": 112,
+      "size": 1
+    },
+    {
+      "entry": "0x01ec0270",
+      "name": "UNKNOWN_117",
+      "opcode": 111,
+      "size": -2
+    },
+    {
+      "entry": "0x01ec0280",
+      "name": "UNKNOWN_110",
+      "opcode": 110,
+      "size": 12
+    },
+    {
+      "entry": "0x01ec0290",
+      "name": "UNKNOWN_109",
+      "opcode": 109,
+      "size": 0
+    },
+    {
+      "entry": "0x01ec02a0",
+      "name": "UNKNOWN_108",
+      "opcode": 108,
+      "size": -2
+    },
+    {
+      "entry": "0x01ec02b0",
+      "name": "UNKNOWN_107",
+      "opcode": 107,
+      "size": 0
+    },
+    {
+      "entry": "0x01ec02c0",
+      "name": "UNKNOWN_106",
+      "opcode": 106,
+      "size": 4
+    },
+    {
+      "entry": "0x01ec02d0",
+      "name": "IF_BUTTON10",
+      "opcode": 105,
+      "size": 9
+    },
+    {
+      "entry": "0x01ec02e0",
+      "name": "UNKNOWN_104",
+      "opcode": 104,
+      "size": -2
+    },
+    {
+      "entry": "0x01ec02f0",
+      "name": "UNKNOWN_103",
+      "opcode": 103,
+      "size": -2
+    },
+    {
+      "entry": "0x01ec0300",
+      "name": "UNKNOWN_102",
+      "opcode": 102,
+      "size": 3
+    },
+    {
+      "entry": "0x01ec0310",
+      "name": "UNKNOWN_94",
+      "opcode": 101,
+      "size": 9
+    },
+    {
+      "entry": "0x01ec0320",
+      "name": "CLANCHANNEL_KICKUSER",
+      "opcode": 100,
+      "size": -1
+    },
+    {
+      "entry": "0x01ec0330",
+      "name": "UNKNOWN_91",
+      "opcode": 99,
+      "size": -1
+    },
+    {
+      "entry": "0x01ec0340",
+      "name": "OPPLAYER4",
+      "opcode": 98,
+      "size": 3
+    },
+    {
+      "entry": "0x01ec0350",
+      "name": "UNKNOWN_97",
+      "opcode": 97,
+      "size": 3
+    },
+    {
+      "entry": "0x01ec0360",
+      "name": "UNKNOWN_96",
+      "opcode": 96,
+      "size": 0
+    },
+    {
+      "entry": "0x01ec0370",
+      "name": "UNKNOWN_102",
+      "opcode": 95,
+      "size": -1
+    },
+    {
+      "entry": "0x01ec0380",
+      "name": "UNKNOWN_98",
+      "opcode": 94,
+      "size": -1
+    },
+    {
+      "entry": "0x01ec0390",
+      "name": "UNKNOWN_94",
+      "opcode": 93,
+      "size": -1
+    },
+    {
+      "entry": "0x01ec03a0",
+      "name": "UNKNOWN_92",
+      "opcode": 92,
+      "size": 8
+    },
+    {
+      "entry": "0x01ec03b0",
+      "name": "UNKNOWN_93",
+      "opcode": 91,
+      "size": -1
+    },
+    {
+      "entry": "0x01ec03c0",
+      "name": "OPLOC4",
+      "opcode": 90,
+      "size": 9
+    },
+    {
+      "entry": "0x01ec03d0",
+      "name": "MESSAGE_PRIVATE_ENCRYPTED",
+      "opcode": 89,
+      "size": -2
+    },
+    {
+      "entry": "0x01ec03e0",
+      "name": "UNKNOWN_88",
+      "opcode": 88,
+      "size": 9
+    },
+    {
+      "entry": "0x01ec03f0",
+      "name": "UNKNOWN_87",
+      "opcode": 87,
+      "size": -1
+    },
+    {
+      "entry": "0x01ec0400",
+      "name": "UNKNOWN_86",
+      "opcode": 86,
+      "size": 3
+    },
+    {
+      "entry": "0x01ec0410",
+      "name": "UNKNOWN_85",
+      "opcode": 85,
+      "size": 18
+    },
+    {
+      "entry": "0x01ec0420",
+      "name": "UNKNOWN_67",
+      "opcode": 84,
+      "size": 1
+    },
+    {
+      "entry": "0x01ec0430",
+      "name": "UNKNOWN_83",
+      "opcode": 83,
+      "size": 8
+    },
+    {
+      "entry": "0x01ec0440",
+      "name": "UNKNOWN_61",
+      "opcode": 82,
+      "size": 4
+    },
+    {
+      "entry": "0x01ec0450",
+      "name": "UNKNOWN_81",
+      "opcode": 81,
+      "size": 5
+    },
+    {
+      "entry": "0x01ec0460",
+      "name": "UNKNOWN_59",
+      "opcode": 80,
+      "size": -1
+    },
+    {
+      "entry": "0x01ec0470",
+      "name": "UNKNOWN_52",
+      "opcode": 79,
+      "size": -1
+    },
+    {
+      "entry": "0x01ec0480",
+      "name": "UNKNOWN_50",
+      "opcode": 78,
+      "size": 2
+    },
+    {
+      "entry": "0x01ec0490",
+      "name": "OPLOC2",
+      "opcode": 77,
+      "size": 9
+    },
+    {
+      "entry": "0x01ec04a0",
+      "name": "UNKNOWN_76",
+      "opcode": 76,
+      "size": -1
+    },
+    {
+      "entry": "0x01ec04b0",
+      "name": "UNKNOWN_75",
+      "opcode": 75,
+      "size": -1
+    },
+    {
+      "entry": "0x01ec04c0",
+      "name": "UNKNOWN_74",
+      "opcode": 74,
+      "size": -1
+    },
+    {
+      "entry": "0x01ec04d0",
+      "name": "UNKNOWN_73",
+      "opcode": 73,
+      "size": 1
+    },
+    {
+      "entry": "0x01ec04e0",
+      "name": "UNKNOWN_72",
+      "opcode": 72,
+      "size": -2
+    },
+    {
+      "entry": "0x01ec04f0",
+      "name": "OPNPC6",
+      "opcode": 71,
+      "size": 3
+    },
+    {
+      "entry": "0x01ec0500",
+      "name": "UNKNOWN_70",
+      "opcode": 70,
+      "size": 8
+    },
+    {
+      "entry": "0x01ec0510",
+      "name": "UNKNOWN_44",
+      "opcode": 69,
+      "size": 6
+    },
+    {
+      "entry": "0x01ec0520",
+      "name": "UNKNOWN_68",
+      "opcode": 68,
+      "size": 6
+    },
+    {
+      "entry": "0x01ec0530",
+      "name": "UNKNOWN_50",
+      "opcode": 67,
+      "size": -1
+    },
+    {
+      "entry": "0x01ec0540",
+      "name": "UNKNOWN_66",
+      "opcode": 66,
+      "size": 4
+    },
+    {
+      "entry": "0x01ec0550",
+      "name": "UNKNOWN_65",
+      "opcode": 65,
+      "size": -2
+    },
+    {
+      "entry": "0x01ec0560",
+      "name": "OPLOC1",
+      "opcode": 64,
+      "size": 9
+    },
+    {
+      "entry": "0x01ec0570",
+      "name": "UNKNOWN_63",
+      "opcode": 63,
+      "size": 4
+    },
+    {
+      "entry": "0x01ec0580",
+      "name": "UNKNOWN_38",
+      "opcode": 62,
+      "size": 9
+    },
+    {
+      "entry": "0x01ec0590",
+      "name": "UNKNOWN_61",
+      "opcode": 61,
+      "size": 3
+    },
+    {
+      "entry": "0x01ec05a0",
+      "name": "UNKNOWN_60",
+      "opcode": 60,
+      "size": -2
+    },
+    {
+      "entry": "0x01ec05b0",
+      "name": "UNKNOWN_37",
+      "opcode": 59,
+      "size": 9
+    },
+    {
+      "entry": "0x01ec05c0",
+      "name": "FRIENDLIST_ADD",
+      "opcode": 58,
+      "size": -1
+    },
+    {
+      "entry": "0x01ec05d0",
+      "name": "UNKNOWN_34",
+      "opcode": 57,
+      "size": 3
+    },
+    {
+      "entry": "0x01ec05e0",
+      "name": "UNKNOWN_56",
+      "opcode": 56,
+      "size": 3
+    },
+    {
+      "entry": "0x01ec05f0",
+      "name": "UNKNOWN_36",
+      "opcode": 55,
+      "size": -1
+    },
+    {
+      "entry": "0x01ec0600",
+      "name": "MESSAGE_PUBLIC",
+      "opcode": 54,
+      "size": -1
+    },
+    {
+      "entry": "0x01ec0610",
+      "name": "UNKNOWN_53",
+      "opcode": 53,
+      "size": 15
+    },
+    {
+      "entry": "0x01ec0620",
+      "name": "UNKNOWN_28",
+      "opcode": 52,
+      "size": 0
+    },
+    {
+      "entry": "0x01ec0630",
+      "name": "UNKNOWN_51",
+      "opcode": 51,
+      "size": 3
+    },
+    {
+      "entry": "0x01ec0640",
+      "name": "UNKNOWN_50",
+      "opcode": 50,
+      "size": 18
+    },
+    {
+      "entry": "0x01ec0650",
+      "name": "UNKNOWN_49",
+      "opcode": 49,
+      "size": 3
+    },
+    {
+      "entry": "0x01ec0660",
+      "name": "UNKNOWN_26",
+      "opcode": 48,
+      "size": 9
+    },
+    {
+      "entry": "0x01ec0670",
+      "name": "UNKNOWN_31",
+      "opcode": 47,
+      "size": -2
+    },
+    {
+      "entry": "0x01ec0680",
+      "name": "OPPLAYER7",
+      "opcode": 46,
+      "size": 3
+    },
+    {
+      "entry": "0x01ec0690",
+      "name": "UNKNOWN_45",
+      "opcode": 45,
+      "size": 5
+    },
+    {
+      "entry": "0x01ec06a0",
+      "name": "UNKNOWN_44",
+      "opcode": 44,
+      "size": 2
+    },
+    {
+      "entry": "0x01ec06b0",
+      "name": "IF_BUTTONT",
+      "opcode": 43,
+      "size": 18
+    },
+    {
+      "entry": "0x01ec06c0",
+      "name": "UNKNOWN_42",
+      "opcode": 42,
+      "size": 9
+    },
+    {
+      "entry": "0x01ec06d0",
+      "name": "UNKNOWN_41",
+      "opcode": 41,
+      "size": 12
+    },
+    {
+      "entry": "0x01ec06e0",
+      "name": "UNKNOWN_40",
+      "opcode": 40,
+      "size": 2
+    },
+    {
+      "entry": "0x01ec06f0",
+      "name": "UNKNOWN_39",
+      "opcode": 39,
+      "size": 0
+    },
+    {
+      "entry": "0x01ec0700",
+      "name": "UNKNOWN_38",
+      "opcode": 38,
+      "size": 9
+    },
+    {
+      "entry": "0x01ec0710",
+      "name": "UNKNOWN_37",
+      "opcode": 37,
+      "size": -1
+    },
+    {
+      "entry": "0x01ec0720",
+      "name": "EVENT_CAMERA_POSITION",
+      "opcode": 36,
+      "size": 4
+    },
+    {
+      "entry": "0x01ec0730",
+      "name": "UNKNOWN_10",
+      "opcode": 35,
+      "size": -2
+    },
+    {
+      "entry": "0x01ec0740",
+      "name": "UNKNOWN_34",
+      "opcode": 34,
+      "size": 7
+    },
+    {
+      "entry": "0x01ec0750",
+      "name": "UNKNOWN_33",
+      "opcode": 33,
+      "size": 3
+    },
+    {
+      "entry": "0x01ec0760",
+      "name": "UNKNOWN_10",
+      "opcode": 32,
+      "size": 8
+    },
+    {
+      "entry": "0x01ec0770",
+      "name": "UNKNOWN_31",
+      "opcode": 31,
+      "size": 5
+    },
+    {
+      "entry": "0x01ec0780",
+      "name": "UNKNOWN_30",
+      "opcode": 30,
+      "size": 17
+    },
+    {
+      "entry": "0x01ec0790",
+      "name": "UNKNOWN_29",
+      "opcode": 29,
+      "size": 8
+    },
+    {
+      "entry": "0x01ec07a0",
+      "name": "UNKNOWN_28",
+      "opcode": 28,
+      "size": -1
+    },
+    {
+      "entry": "0x01ec07b0",
+      "name": "UNKNOWN_5",
+      "opcode": 27,
+      "size": 2
+    },
+    {
+      "entry": "0x01ec07c0",
+      "name": "UNKNOWN_26",
+      "opcode": 26,
+      "size": 8
+    },
+    {
+      "entry": "0x01ec07d0",
+      "name": "UNKNOWN_25",
+      "opcode": 25,
+      "size": 3
+    },
+    {
+      "entry": "0x01ec07e0",
+      "name": "UNKNOWN_1",
+      "opcode": 24,
+      "size": 4
+    },
+    {
+      "entry": "0x01ec07f0",
+      "name": "UNKNOWN_23",
+      "opcode": 23,
+      "size": -1
+    },
+    {
+      "entry": "0x01ec0800",
+      "name": "UNKNOWN_22",
+      "opcode": 22,
+      "size": -2
+    },
+    {
+      "entry": "0x01ec0810",
+      "name": "UNKNOWN_0",
+      "opcode": 21,
+      "size": 9
+    },
+    {
+      "entry": "0x01ec0820",
+      "name": "UNKNOWN_20",
+      "opcode": 20,
+      "size": -1
+    },
+    {
+      "entry": "0x01ec0830",
+      "name": "UNKNOWN_19",
+      "opcode": 19,
+      "size": -1
+    },
+    {
+      "entry": "0x01ec0840",
+      "name": "UNKNOWN_18",
+      "opcode": 18,
+      "size": 9
+    },
+    {
+      "entry": "0x01ec0850",
+      "name": "UNKNOWN_17",
+      "opcode": 17,
+      "size": 4
+    },
+    {
+      "entry": "0x01ec0860",
+      "name": "UNKNOWN_16",
+      "opcode": 16,
+      "size": 18
+    },
+    {
+      "entry": "0x01ec0870",
+      "name": "UNKNOWN_15",
+      "opcode": 15,
+      "size": 9
+    },
+    {
+      "entry": "0x01ec0880",
+      "name": "UNKNOWN_14",
+      "opcode": 14,
+      "size": -1
+    },
+    {
+      "entry": "0x01ec0890",
+      "name": "UNKNOWN_13",
+      "opcode": 13,
+      "size": 13
+    },
+    {
+      "entry": "0x01ec08a0",
+      "name": "UNKNOWN_12",
+      "opcode": 12,
+      "size": -2
+    },
+    {
+      "entry": "0x01ec08b0",
+      "name": "UNKNOWN_11",
+      "opcode": 11,
+      "size": 3
+    },
+    {
+      "entry": "0x01ec08c0",
+      "name": "UNKNOWN_10",
+      "opcode": 10,
+      "size": 1
+    },
+    {
+      "entry": "0x01ec08d0",
+      "name": "UNKNOWN_9",
+      "opcode": 9,
+      "size": 9
+    },
+    {
+      "entry": "0x01ec08e0",
+      "name": "UNKNOWN_8",
+      "opcode": 8,
+      "size": 9
+    },
+    {
+      "entry": "0x01ec08f0",
+      "name": "UNKNOWN_7",
+      "opcode": 7,
+      "size": 4
+    },
+    {
+      "entry": "0x01ec0900",
+      "name": "UNKNOWN_6",
+      "opcode": 6,
+      "size": -1
+    },
+    {
+      "entry": "0x01ec0910",
+      "name": "UNKNOWN_5",
+      "opcode": 5,
+      "size": 1
+    },
+    {
+      "entry": "0x01ec0920",
+      "name": "UNKNOWN_4",
+      "opcode": 4,
+      "size": -1
+    },
+    {
+      "entry": "0x01ec0930",
+      "name": "UNKNOWN_3",
+      "opcode": 3,
+      "size": -1
+    },
+    {
+      "entry": "0x01ec0940",
+      "name": "UNKNOWN_2",
+      "opcode": 2,
+      "size": 6
+    },
+    {
+      "entry": "0x01ec0950",
+      "name": "UNKNOWN_1",
+      "opcode": 1,
+      "size": 18
+    },
+    {
+      "entry": "0x01ec0960",
+      "name": "UNKNOWN_0",
+      "opcode": 0,
+      "size": -1
+    }
+  ],
+  "SERVER": [
+    {
+      "entry": "0x01e8a6e0",
+      "name": "UNKNOWN_209",
+      "opcode": 189,
+      "size": 15
+    },
+    {
+      "entry": "0x01e8a720",
+      "name": "UNKNOWN_210",
+      "opcode": 210,
+      "size": 33
+    },
+    {
+      "entry": "0x01e8a760",
+      "name": "UNKNOWN_228",
+      "opcode": 158,
+      "size": 0
+    },
+    {
+      "entry": "0x01e8a7a0",
+      "name": "MISC_NEW_945",
+      "opcode": 13,
+      "size": 0
+    },
+    {
+      "entry": "0x01e8a7e0",
+      "name": "UNKNOWN_125",
+      "opcode": 21,
+      "size": 19
+    },
+    {
+      "entry": "0x01e8a820",
+      "name": "UNKNOWN_130",
+      "opcode": 178,
+      "size": 17
+    },
+    {
+      "entry": "0x01e8a860",
+      "name": "UNKNOWN_96",
+      "opcode": 12,
+      "size": 12
+    },
+    {
+      "entry": "0x01e8a8a0",
+      "name": "UNKNOWN_126",
+      "opcode": 81,
+      "size": 25
+    },
+    {
+      "entry": "0x01e8a8e0",
+      "name": "UNKNOWN_95",
+      "opcode": 23,
+      "size": 10
+    },
+    {
+      "entry": "0x01e8a920",
+      "name": "NEW_AUDIO945",
+      "opcode": 160,
+      "size": 4
+    },
+    {
+      "entry": "0x01e8a960",
+      "name": "UNKNOWN_71",
+      "opcode": 42,
+      "size": 5
+    },
+    {
+      "entry": "0x01e8a9a0",
+      "name": "UNKNOWN_100",
+      "opcode": 10,
+      "size": 11
+    },
+    {
+      "entry": "0x01e8a9e0",
+      "name": "JS5_RELOAD",
+      "opcode": 134,
+      "size": 0
+    },
+    {
+      "entry": "0x01e8aa20",
+      "name": "UNKNOWN_69",
+      "opcode": 124,
+      "size": 5
+    },
+    {
+      "entry": "0x01e8aa60",
+      "name": "UNKNOWN_131",
+      "opcode": 215,
+      "size": 4
+    },
+    {
+      "entry": "0x01e8aaa0",
+      "name": "SOUND_MIXBUSS_ADD",
+      "opcode": 146,
+      "size": 6
+    },
+    {
+      "entry": "0x01e8aae0",
+      "name": "UNKNOWN_212",
+      "opcode": 151,
+      "size": 6
+    },
+    {
+      "entry": "0x01e8ab20",
+      "name": "VORBIS_SOUND_GROUP_STOP",
+      "opcode": 169,
+      "size": 2
+    },
+    {
+      "entry": "0x01e8ab60",
+      "name": "UNKNOWN_157",
+      "opcode": 203,
+      "size": 2
+    },
+    {
+      "entry": "0x01e8aba0",
+      "name": "UNKNOWN_221",
+      "opcode": 163,
+      "size": 2
+    },
+    {
+      "entry": "0x01e8abe0",
+      "name": "UNKNOWN_214",
+      "opcode": 207,
+      "size": 12
+    },
+    {
+      "entry": "0x01e8ac20",
+      "name": "VORBIS_PRELOAD_SOUNDS",
+      "opcode": 217,
+      "size": 4
+    },
+    {
+      "entry": "0x01e8ac60",
+      "name": "UNKNOWN_24",
+      "opcode": 34,
+      "size": 0
+    },
+    {
+      "entry": "0x01e8aca0",
+      "name": "UNKNOWN_68",
+      "opcode": 77,
+      "size": 8
+    },
+    {
+      "entry": "0x01e8ace0",
+      "name": "UNKNOWN_1",
+      "opcode": 112,
+      "size": 10
+    },
+    {
+      "entry": "0x01e8ad20",
+      "name": "UNKNOWN_111",
+      "opcode": 15,
+      "size": 10
+    },
+    {
+      "entry": "0x01e8ad60",
+      "name": "PLAYER_GROUP_VARPS",
+      "opcode": 176,
+      "size": -2
+    },
+    {
+      "entry": "0x01e8ada0",
+      "name": "UNKNOWN_79",
+      "opcode": 87,
+      "size": 4
+    },
+    {
+      "entry": "0x01e8ade0",
+      "name": "UNKNOWN_19",
+      "opcode": 3,
+      "size": 6
+    },
+    {
+      "entry": "0x01e8ae20",
+      "name": "SERVER_TICK_END",
+      "opcode": 52,
+      "size": 0
+    },
+    {
+      "entry": "0x01e8ae60",
+      "name": "UNKNOWN_53",
+      "opcode": 32,
+      "size": 6
+    },
+    {
+      "entry": "0x01e8aea0",
+      "name": "UNKNOWN_104",
+      "opcode": 68,
+      "size": 6
+    },
+    {
+      "entry": "0x01e8aee0",
+      "name": "UNKNOWN_29",
+      "opcode": 95,
+      "size": 4
+    },
+    {
+      "entry": "0x01e8af20",
+      "name": "UNKNOWN_28",
+      "opcode": 44,
+      "size": 0
+    },
+    {
+      "entry": "0x01e8af60",
+      "name": "CREATE_ACCOUNT_REPLY",
+      "opcode": 106,
+      "size": 1
+    },
+    {
+      "entry": "0x01e8afa0",
+      "name": "UNKNOWN_177",
+      "opcode": 110,
+      "size": -2
+    },
+    {
+      "entry": "0x01e8afe0",
+      "name": "UNNAMED_1",
+      "opcode": 191,
+      "size": -1
+    },
+    {
+      "entry": "0x01e8b020",
+      "name": "UNKNOWN_217",
+      "opcode": 166,
+      "size": -1
+    },
+    {
+      "entry": "0x01e8b060",
+      "name": "UNKNOWN_64",
+      "opcode": 7,
+      "size": -1
+    },
+    {
+      "entry": "0x01e8b0a0",
+      "name": "UNKNOWN_32",
+      "opcode": 20,
+      "size": -1
+    },
+    {
+      "entry": "0x01e8b0e0",
+      "name": "UNKNOWN_108",
+      "opcode": 116,
+      "size": -1
+    },
+    {
+      "entry": "0x01e8b120",
+      "name": "UNKNOWN_30",
+      "opcode": 5,
+      "size": -1
+    },
+    {
+      "entry": "0x01e8b160",
+      "name": "UNKNOWN_18",
+      "opcode": 91,
+      "size": -1
+    },
+    {
+      "entry": "0x01e8b1a0",
+      "name": "UNKNOWN_52",
+      "opcode": 57,
+      "size": -1
+    },
+    {
+      "entry": "0x01e8b1e0",
+      "name": "UNKNOWN_51",
+      "opcode": 93,
+      "size": -1
+    },
+    {
+      "entry": "0x01e8b220",
+      "name": "WORLDLIST_FETCH_REPLY",
+      "opcode": 101,
+      "size": -2
+    },
+    {
+      "entry": "0x01e8b260",
+      "name": "UNKNOWN_9",
+      "opcode": 37,
+      "size": -2
+    },
+    {
+      "entry": "0x01e8b460",
+      "name": "UNKNOWN_72",
+      "opcode": 70,
+      "size": 2
+    },
+    {
+      "entry": "0x01e8b4a0",
+      "name": "UNKNOWN_33",
+      "opcode": 24,
+      "size": -1
+    },
+    {
+      "entry": "0x01e8b4e0",
+      "name": "UNKNOWN_121",
+      "opcode": 64,
+      "size": -1
+    },
+    {
+      "entry": "0x01e8b520",
+      "name": "POINTLIGHT_ATTENUATION_FALLOFF",
+      "opcode": 200,
+      "size": 4
+    },
+    {
+      "entry": "0x01e8b560",
+      "name": "UNKNOWN_156",
+      "opcode": 182,
+      "size": 4
+    },
+    {
+      "entry": "0x01e8b5a0",
+      "name": "UNKNOWN_14",
+      "opcode": 59,
+      "size": 2
+    },
+    {
+      "entry": "0x01e8b5e0",
+      "name": "PLAYER_GROUP_FULL",
+      "opcode": 26,
+      "size": -2
+    },
+    {
+      "entry": "0x01e8b620",
+      "name": "UNKNOWN_16",
+      "opcode": 8,
+      "size": 10
+    },
+    {
+      "entry": "0x01e8b660",
+      "name": "UNKNOWN_152",
+      "opcode": 2,
+      "size": -1
+    },
+    {
+      "entry": "0x01e8b6a0",
+      "name": "UNKNOWN_148",
+      "opcode": 66,
+      "size": -2
+    },
+    {
+      "entry": "0x01e8b6e0",
+      "name": "UNKNOWN_2",
+      "opcode": 33,
+      "size": -2
+    },
+    {
+      "entry": "0x01e8b720",
+      "name": "CREATE_SUGGEST_NAME_REPLY",
+      "opcode": 223,
+      "size": -1
+    },
+    {
+      "entry": "0x01e8b760",
+      "name": "CREATE_SUGGEST_NAME_ERROR",
+      "opcode": 102,
+      "size": 1
+    },
+    {
+      "entry": "0x01e8b7a0",
+      "name": "UNKNOWN_62",
+      "opcode": 82,
+      "size": 1
+    },
+    {
+      "entry": "0x01e8b7e0",
+      "name": "UNKNOWN_149",
+      "opcode": 162,
+      "size": 2
+    },
+    {
+      "entry": "0x01e8b820",
+      "name": "UNKNOWN_83",
+      "opcode": 107,
+      "size": 10
+    },
+    {
+      "entry": "0x01e8b860",
+      "name": "LOBBY_TICK_END",
+      "opcode": 22,
+      "size": 0
+    },
+    {
+      "entry": "0x01e8b8a0",
+      "name": "UNKNOWN_105",
+      "opcode": 61,
+      "size": 5
+    },
+    {
+      "entry": "0x01e8b8e0",
+      "name": "UNKNOWN_162",
+      "opcode": 168,
+      "size": 5
+    },
+    {
+      "entry": "0x01e8b920",
+      "name": "UNKNOWN_132",
+      "opcode": 130,
+      "size": 9
+    },
+    {
+      "entry": "0x01e8b960",
+      "name": "UNKNOWN_143",
+      "opcode": 190,
+      "size": 9
+    },
+    {
+      "entry": "0x01e8b9a0",
+      "name": "UNKNOWN_34",
+      "opcode": 76,
+      "size": 6
+    },
+    {
+      "entry": "0x01e8b9e0",
+      "name": "MISC_NEW_946",
+      "opcode": 94,
+      "size": 8
+    },
+    {
+      "entry": "0x01e8ba20",
+      "name": "SPOTANIM_SPECIFIC_ALT",
+      "opcode": 192,
+      "size": 15
+    },
+    {
+      "entry": "0x01e8ba60",
+      "name": "UNKNOWN_119",
+      "opcode": 47,
+      "size": 11
+    },
+    {
+      "entry": "0x01e8baa0",
+      "name": "UNKNOWN_220",
+      "opcode": 184,
+      "size": 5
+    },
+    {
+      "entry": "0x01e8bae0",
+      "name": "UNKNOWN_63",
+      "opcode": 113,
+      "size": 10
+    },
+    {
+      "entry": "0x01e8bb20",
+      "name": "UNKNOWN_66",
+      "opcode": 96,
+      "size": 10
+    },
+    {
+      "entry": "0x01e8bb60",
+      "name": "MIDI_SONG",
+      "opcode": 6,
+      "size": 4
+    },
+    {
+      "entry": "0x01e8bba0",
+      "name": "VORBIS_SPEECH_SOUND",
+      "opcode": 100,
+      "size": 8
+    },
+    {
+      "entry": "0x01e8bbe0",
+      "name": "UNKNOWN_103",
+      "opcode": 58,
+      "size": 8
+    },
+    {
+      "entry": "0x01e8bc20",
+      "name": "UNKNOWN_93",
+      "opcode": 54,
+      "size": 8
+    },
+    {
+      "entry": "0x01e8bc60",
+      "name": "UNKNOWN_168",
+      "opcode": 142,
+      "size": 5
+    },
+    {
+      "entry": "0x01e8bca0",
+      "name": "CAM_REMOVEROOF",
+      "opcode": 45,
+      "size": 4
+    },
+    {
+      "entry": "0x01e8bce0",
+      "name": "UNKNOWN_7",
+      "opcode": 114,
+      "size": 10
+    },
+    {
+      "entry": "0x01e8bd20",
+      "name": "UNKNOWN_65",
+      "opcode": 9,
+      "size": 8
+    },
+    {
+      "entry": "0x01e8bd60",
+      "name": "UNKNOWN_41",
+      "opcode": 120,
+      "size": 8
+    },
+    {
+      "entry": "0x01e8bda0",
+      "name": "UNKNOWN_117",
+      "opcode": 31,
+      "size": 5
+    },
+    {
+      "entry": "0x01e8bde0",
+      "name": "CLANSETTINGS_DELTA",
+      "opcode": 43,
+      "size": -2
+    },
+    {
+      "entry": "0x01e8be20",
+      "name": "UNKNOWN_114",
+      "opcode": 117,
+      "size": 10
+    },
+    {
+      "entry": "0x01e8be60",
+      "name": "UNKNOWN_97",
+      "opcode": 104,
+      "size": 12
+    },
+    {
+      "entry": "0x01e8bea0",
+      "name": "UNKNOWN_112",
+      "opcode": 67,
+      "size": 8
+    },
+    {
+      "entry": "0x01e8bee0",
+      "name": "CAM_FORCEANGLE",
+      "opcode": 0,
+      "size": 4
+    },
+    {
+      "entry": "0x01e8bf20",
+      "name": "UNKNOWN_88",
+      "opcode": 118,
+      "size": 30
+    },
+    {
+      "entry": "0x01e8bf60",
+      "name": "UNKNOWN_31",
+      "opcode": 92,
+      "size": 32
+    },
+    {
+      "entry": "0x01e8bfa0",
+      "name": "UNKNOWN_69",
+      "opcode": 80,
+      "size": 25
+    },
+    {
+      "entry": "0x01e8bfe0",
+      "name": "UNKNOWN_107",
+      "opcode": 16,
+      "size": 25
+    },
+    {
+      "entry": "0x01e8c020",
+      "name": "UNKNOWN_37",
+      "opcode": 119,
+      "size": 23
+    },
+    {
+      "entry": "0x01e8c060",
+      "name": "UNKNOWN_25",
+      "opcode": 36,
+      "size": 19
+    },
+    {
+      "entry": "0x01e8c0a0",
+      "name": "UNKNOWN_17",
+      "opcode": 111,
+      "size": 6
+    },
+    {
+      "entry": "0x01e8c0e0",
+      "name": "UNKNOWN_75",
+      "opcode": 103,
+      "size": 8
+    },
+    {
+      "entry": "0x01e8c120",
+      "name": "UPDATE_IGNORELIST",
+      "opcode": 165,
+      "size": -2
+    },
+    {
+      "entry": "0x01e8c160",
+      "name": "UNKNOWN_163",
+      "opcode": 205,
+      "size": 8
+    },
+    {
+      "entry": "0x01e8c1a0",
+      "name": "UNKNOWN_147",
+      "opcode": 129,
+      "size": 0
+    },
+    {
+      "entry": "0x01e8c1e0",
+      "name": "REBUILD_NORMAL",
+      "opcode": 216,
+      "size": -2
+    },
+    {
+      "entry": "0x01e8c220",
+      "name": "UPDATE_FRIENDCHAT_CHANNEL_FULL",
+      "opcode": 131,
+      "size": -2
+    },
+    {
+      "entry": "0x01e8c260",
+      "name": "UNKNOWN_169",
+      "opcode": 198,
+      "size": 0
+    },
+    {
+      "entry": "0x01e8c2a0",
+      "name": "UNKNOWN_188",
+      "opcode": 202,
+      "size": 1
+    },
+    {
+      "entry": "0x01e8c2e0",
+      "name": "MESSAGE_QUICKCHAT_PRIVATE",
+      "opcode": 175,
+      "size": -1
+    },
+    {
+      "entry": "0x01e8c320",
+      "name": "UNKNOWN_216",
+      "opcode": 180,
+      "size": 2
+    },
+    {
+      "entry": "0x01e8c360",
+      "name": "LOGOUT",
+      "opcode": 179,
+      "size": 1
+    },
+    {
+      "entry": "0x01e8c3a0",
+      "name": "UNKNOWN_50",
+      "opcode": 48,
+      "size": 1
+    },
+    {
+      "entry": "0x01e8c3e0",
+      "name": "UNKNOWN_211",
+      "opcode": 194,
+      "size": 8
+    },
+    {
+      "entry": "0x01ebe360",
+      "name": "UNKNOWN_219",
+      "opcode": 225,
+      "size": -2
+    },
+    {
+      "entry": "0x01ebe3a0",
+      "name": "UNKNOWN_224",
+      "opcode": 224,
+      "size": 29
+    },
+    {
+      "entry": "0x01ebe3e0",
+      "name": "MESSAGE_CLANCHANNEL_SYSTEM",
+      "opcode": 222,
+      "size": -1
+    },
+    {
+      "entry": "0x01ebe420",
+      "name": "UNKNOWN_221",
+      "opcode": 221,
+      "size": 1
+    },
+    {
+      "entry": "0x01ebe460",
+      "name": "UNKNOWN_220",
+      "opcode": 220,
+      "size": 2
+    },
+    {
+      "entry": "0x01ebe4a0",
+      "name": "MESSAGE_PRIVATE_ECHO",
+      "opcode": 219,
+      "size": -2
+    },
+    {
+      "entry": "0x01ebe4e0",
+      "name": "UNKNOWN_218",
+      "opcode": 218,
+      "size": 28
+    },
+    {
+      "entry": "0x01ebe520",
+      "name": "UNKNOWN_208",
+      "opcode": 214,
+      "size": 3
+    },
+    {
+      "entry": "0x01ebe560",
+      "name": "UNKNOWN_213",
+      "opcode": 213,
+      "size": 0
+    },
+    {
+      "entry": "0x01ebe5a0",
+      "name": "UNKNOWN_212",
+      "opcode": 212,
+      "size": 1
+    },
+    {
+      "entry": "0x01ebe5e0",
+      "name": "UNKNOWN_211",
+      "opcode": 211,
+      "size": 0
+    },
+    {
+      "entry": "0x01ebe620",
+      "name": "CLANCHANNEL_DELTA",
+      "opcode": 209,
+      "size": -2
+    },
+    {
+      "entry": "0x01ebe660",
+      "name": "UNKNOWN_208",
+      "opcode": 208,
+      "size": 10
+    },
+    {
+      "entry": "0x01ebe6a0",
+      "name": "UNKNOWN_206",
+      "opcode": 206,
+      "size": -1
+    },
+    {
+      "entry": "0x01ebe6e0",
+      "name": "UNKNOWN_204",
+      "opcode": 204,
+      "size": 14
+    },
+    {
+      "entry": "0x01ebe720",
+      "name": "UPDATE_INV_PARTIAL",
+      "opcode": 201,
+      "size": -2
+    },
+    {
+      "entry": "0x01ebe760",
+      "name": "UNKNOWN_199",
+      "opcode": 199,
+      "size": -1
+    },
+    {
+      "entry": "0x01ebe7a0",
+      "name": "UNKNOWN_197",
+      "opcode": 197,
+      "size": 14
+    },
+    {
+      "entry": "0x01ebe7e0",
+      "name": "UNKNOWN_196",
+      "opcode": 196,
+      "size": -1
+    },
+    {
+      "entry": "0x01ebe820",
+      "name": "UNKNOWN_202",
+      "opcode": 195,
+      "size": 3
+    },
+    {
+      "entry": "0x01ebe860",
+      "name": "UNKNOWN_193",
+      "opcode": 193,
+      "size": 6
+    },
+    {
+      "entry": "0x01ebe8a0",
+      "name": "UNKNOWN_188",
+      "opcode": 188,
+      "size": 4
+    },
+    {
+      "entry": "0x01ebe8e0",
+      "name": "UNKNOWN_187",
+      "opcode": 187,
+      "size": 10
+    },
+    {
+      "entry": "0x01ebe920",
+      "name": "UNKNOWN_186",
+      "opcode": 186,
+      "size": 3
+    },
+    {
+      "entry": "0x01ebe960",
+      "name": "UNKNOWN_200",
+      "opcode": 185,
+      "size": 8
+    },
+    {
+      "entry": "0x01ebe9a0",
+      "name": "UNKNOWN_183",
+      "opcode": 183,
+      "size": 1
+    },
+    {
+      "entry": "0x01ebe9e0",
+      "name": "UNKNOWN_181",
+      "opcode": 181,
+      "size": 5
+    },
+    {
+      "entry": "0x01ebea20",
+      "name": "UNKNOWN_177",
+      "opcode": 177,
+      "size": -2
+    },
+    {
+      "entry": "0x01ebea60",
+      "name": "UNKNOWN_174",
+      "opcode": 174,
+      "size": 4
+    },
+    {
+      "entry": "0x01ebeaa0",
+      "name": "MESSAGE_QUICKCHAT_PRIVATE_ECHO",
+      "opcode": 173,
+      "size": -1
+    },
+    {
+      "entry": "0x01ebeae0",
+      "name": "UNKNOWN_172",
+      "opcode": 172,
+      "size": 10
+    },
+    {
+      "entry": "0x01ebeb20",
+      "name": "UNKNOWN_33",
+      "opcode": 171,
+      "size": -1
+    },
+    {
+      "entry": "0x01ebeb60",
+      "name": "UNKNOWN_195",
+      "opcode": 170,
+      "size": 3
+    },
+    {
+      "entry": "0x01ebeba0",
+      "name": "UNKNOWN_167",
+      "opcode": 167,
+      "size": 1
+    },
+    {
+      "entry": "0x01ebebe0",
+      "name": "UNKNOWN_164",
+      "opcode": 164,
+      "size": 14
+    },
+    {
+      "entry": "0x01ebec20",
+      "name": "UNKNOWN_193",
+      "opcode": 161,
+      "size": 21
+    },
+    {
+      "entry": "0x01ebec60",
+      "name": "MESSAGE_QUICKCHAT_FRIENDCHAT",
+      "opcode": 159,
+      "size": -1
+    },
+    {
+      "entry": "0x01ebeca0",
+      "name": "CAM2_ENABLE",
+      "opcode": 157,
+      "size": 1
+    },
+    {
+      "entry": "0x01ebece0",
+      "name": "UNKNOWN_184",
+      "opcode": 156,
+      "size": 1
+    },
+    {
+      "entry": "0x01ebed20",
+      "name": "UNKNOWN_180",
+      "opcode": 155,
+      "size": -2
+    },
+    {
+      "entry": "0x01ebed60",
+      "name": "UNKNOWN_154",
+      "opcode": 154,
+      "size": -2
+    },
+    {
+      "entry": "0x01ebeda0",
+      "name": "UNKNOWN_153",
+      "opcode": 153,
+      "size": -2
+    },
+    {
+      "entry": "0x01ebede0",
+      "name": "UNKNOWN_152",
+      "opcode": 152,
+      "size": -1
+    },
+    {
+      "entry": "0x01ebee20",
+      "name": "UNKNOWN_150",
+      "opcode": 150,
+      "size": 8
+    },
+    {
+      "entry": "0x01ebee60",
+      "name": "UNKNOWN_149",
+      "opcode": 149,
+      "size": 9
+    },
+    {
+      "entry": "0x01ebeea0",
+      "name": "UNKNOWN_16",
+      "opcode": 148,
+      "size": 5
+    },
+    {
+      "entry": "0x01ebeee0",
+      "name": "UNKNOWN_147",
+      "opcode": 147,
+      "size": -2
+    },
+    {
+      "entry": "0x01ebef20",
+      "name": "UNKNOWN_145",
+      "opcode": 145,
+      "size": 1
+    },
+    {
+      "entry": "0x01ebef60",
+      "name": "UNKNOWN_144",
+      "opcode": 144,
+      "size": 1
+    },
+    {
+      "entry": "0x01ebefa0",
+      "name": "UNKNOWN_143",
+      "opcode": 143,
+      "size": -1
+    },
+    {
+      "entry": "0x01ebefe0",
+      "name": "UNKNOWN_178",
+      "opcode": 141,
+      "size": 6
+    },
+    {
+      "entry": "0x01ebf020",
+      "name": "UNKNOWN_140",
+      "opcode": 140,
+      "size": 2
+    },
+    {
+      "entry": "0x01ebf060",
+      "name": "UNKNOWN_165",
+      "opcode": 139,
+      "size": 3
+    },
+    {
+      "entry": "0x01ebf0a0",
+      "name": "UNKNOWN_155",
+      "opcode": 138,
+      "size": -2
+    },
+    {
+      "entry": "0x01ebf0e0",
+      "name": "UNKNOWN_137",
+      "opcode": 137,
+      "size": 0
+    },
+    {
+      "entry": "0x01ebf120",
+      "name": "UNKNOWN_152",
+      "opcode": 136,
+      "size": 3
+    },
+    {
+      "entry": "0x01ebf160",
+      "name": "UNKNOWN_135",
+      "opcode": 135,
+      "size": 3
+    },
+    {
+      "entry": "0x01ebf1a0",
+      "name": "UNKNOWN_133",
+      "opcode": 133,
+      "size": 3
+    },
+    {
+      "entry": "0x01ebf1e0",
+      "name": "UNKNOWN_132",
+      "opcode": 132,
+      "size": 3
+    },
+    {
+      "entry": "0x01ebf220",
+      "name": "UNKNOWN_128",
+      "opcode": 128,
+      "size": 5
+    },
+    {
+      "entry": "0x01ebf260",
+      "name": "UNKNOWN_127",
+      "opcode": 127,
+      "size": 11
+    },
+    {
+      "entry": "0x01ebf2a0",
+      "name": "UNKNOWN_151",
+      "opcode": 126,
+      "size": -1
+    },
+    {
+      "entry": "0x01ebf2e0",
+      "name": "UNKNOWN_125",
+      "opcode": 125,
+      "size": 4
+    },
+    {
+      "entry": "0x01ebf320",
+      "name": "UNKNOWN_123",
+      "opcode": 123,
+      "size": 6
+    },
+    {
+      "entry": "0x01ebf360",
+      "name": "UNKNOWN_122",
+      "opcode": 122,
+      "size": -1
+    },
+    {
+      "entry": "0x01ebf3a0",
+      "name": "UNKNOWN_121",
+      "opcode": 121,
+      "size": 6
+    },
+    {
+      "entry": "0x01ebf3e0",
+      "name": "UNKNOWN_115",
+      "opcode": 115,
+      "size": -1
+    },
+    {
+      "entry": "0x01ebf420",
+      "name": "UNKNOWN_146",
+      "opcode": 109,
+      "size": -2
+    },
+    {
+      "entry": "0x01ebf460",
+      "name": "UNKNOWN_108",
+      "opcode": 108,
+      "size": -2
+    },
+    {
+      "entry": "0x01ebf4a0",
+      "name": "UNKNOWN_105",
+      "opcode": 105,
+      "size": -2
+    },
+    {
+      "entry": "0x01ebf4e0",
+      "name": "UNKNOWN_99",
+      "opcode": 99,
+      "size": -2
+    },
+    {
+      "entry": "0x01ebf520",
+      "name": "UNKNOWN_98",
+      "opcode": 98,
+      "size": 6
+    },
+    {
+      "entry": "0x01ebf560",
+      "name": "UNKNOWN_97",
+      "opcode": 97,
+      "size": -2
+    },
+    {
+      "entry": "0x01ebf5a0",
+      "name": "UNKNOWN_90",
+      "opcode": 90,
+      "size": 28
+    },
+    {
+      "entry": "0x01ebf5e0",
+      "name": "UNKNOWN_140",
+      "opcode": 89,
+      "size": 3
+    },
+    {
+      "entry": "0x01ebf620",
+      "name": "UNKNOWN_88",
+      "opcode": 88,
+      "size": -2
+    },
+    {
+      "entry": "0x01ebf660",
+      "name": "UNKNOWN_86",
+      "opcode": 86,
+      "size": -1
+    },
+    {
+      "entry": "0x01ebf6a0",
+      "name": "UNKNOWN_85",
+      "opcode": 85,
+      "size": -2
+    },
+    {
+      "entry": "0x01ebf6e0",
+      "name": "UNKNOWN_84",
+      "opcode": 84,
+      "size": -1
+    },
+    {
+      "entry": "0x01ebf720",
+      "name": "UNKNOWN_83",
+      "opcode": 83,
+      "size": 2
+    },
+    {
+      "entry": "0x01ebf760",
+      "name": "UNKNOWN_135",
+      "opcode": 79,
+      "size": 6
+    },
+    {
+      "entry": "0x01ebf7a0",
+      "name": "UNKNOWN_78",
+      "opcode": 78,
+      "size": -2
+    },
+    {
+      "entry": "0x01ebf7e0",
+      "name": "UNKNOWN_124",
+      "opcode": 75,
+      "size": 14
+    },
+    {
+      "entry": "0x01ebf820",
+      "name": "UNKNOWN_74",
+      "opcode": 74,
+      "size": 3
+    },
+    {
+      "entry": "0x01ebf860",
+      "name": "UNKNOWN_73",
+      "opcode": 73,
+      "size": 1
+    },
+    {
+      "entry": "0x01ebf8a0",
+      "name": "UNKNOWN_72",
+      "opcode": 72,
+      "size": -1
+    },
+    {
+      "entry": "0x01ebf8e0",
+      "name": "UNKNOWN_122",
+      "opcode": 71,
+      "size": -2
+    },
+    {
+      "entry": "0x01ebf920",
+      "name": "IF_SETTEXT",
+      "opcode": 69,
+      "size": -2
+    },
+    {
+      "entry": "0x01ebf960",
+      "name": "UNKNOWN_102",
+      "opcode": 65,
+      "size": 3
+    },
+    {
+      "entry": "0x01ebf9a0",
+      "name": "UNKNOWN_94",
+      "opcode": 63,
+      "size": -1
+    },
+    {
+      "entry": "0x01ebf9e0",
+      "name": "UNKNOWN_92",
+      "opcode": 62,
+      "size": -2
+    },
+    {
+      "entry": "0x01ebfa20",
+      "name": "UNKNOWN_60",
+      "opcode": 60,
+      "size": -2
+    },
+    {
+      "entry": "0x01ebfa60",
+      "name": "IF_SETSCROLLPOS",
+      "opcode": 56,
+      "size": 6
+    },
+    {
+      "entry": "0x01ebfaa0",
+      "name": "UNKNOWN_55",
+      "opcode": 55,
+      "size": 1
+    },
+    {
+      "entry": "0x01ebfae0",
+      "name": "UNKNOWN_53",
+      "opcode": 53,
+      "size": 36
+    },
+    {
+      "entry": "0x01ebfb20",
+      "name": "SET_TARGET",
+      "opcode": 51,
+      "size": 3
+    },
+    {
+      "entry": "0x01ebfb60",
+      "name": "UNKNOWN_50",
+      "opcode": 50,
+      "size": 0
+    },
+    {
+      "entry": "0x01ebfba0",
+      "name": "UNKNOWN_49",
+      "opcode": 49,
+      "size": 0
+    },
+    {
+      "entry": "0x01ebfbe0",
+      "name": "UNKNOWN_188",
+      "opcode": 46,
+      "size": -1
+    },
+    {
+      "entry": "0x01ebfc20",
+      "name": "UNKNOWN_80",
+      "opcode": 41,
+      "size": 3
+    },
+    {
+      "entry": "0x01ebfc60",
+      "name": "UNKNOWN_40",
+      "opcode": 40,
+      "size": 7
+    },
+    {
+      "entry": "0x01ebfca0",
+      "name": "PLAYER_INFO",
+      "opcode": 39,
+      "size": -2
+    },
+    {
+      "entry": "0x01ebfce0",
+      "name": "UNKNOWN_38",
+      "opcode": 38,
+      "size": 4
+    },
+    {
+      "entry": "0x01ebfd20",
+      "name": "UNKNOWN_35",
+      "opcode": 35,
+      "size": 20
+    },
+    {
+      "entry": "0x01ebfd60",
+      "name": "UNKNOWN_67",
+      "opcode": 30,
+      "size": -2
+    },
+    {
+      "entry": "0x01ebfda0",
+      "name": "UNKNOWN_29",
+      "opcode": 29,
+      "size": 3
+    },
+    {
+      "entry": "0x01ebfde0",
+      "name": "UNKNOWN_171",
+      "opcode": 28,
+      "size": 2
+    },
+    {
+      "entry": "0x01ebfe20",
+      "name": "UNKNOWN_27",
+      "opcode": 27,
+      "size": -2
+    },
+    {
+      "entry": "0x01ebfe60",
+      "name": "UNKNOWN_25",
+      "opcode": 25,
+      "size": -1
+    },
+    {
+      "entry": "0x01ebfea0",
+      "name": "UNKNOWN_19",
+      "opcode": 19,
+      "size": -1
+    },
+    {
+      "entry": "0x01ebfee0",
+      "name": "TELEMETRY_GRID_MOVE_ROW",
+      "opcode": 18,
+      "size": 3
+    },
+    {
+      "entry": "0x01ebff20",
+      "name": "UNKNOWN_49",
+      "opcode": 17,
+      "size": -1
+    },
+    {
+      "entry": "0x01ebff60",
+      "name": "UNKNOWN_46",
+      "opcode": 14,
+      "size": -2
+    },
+    {
+      "entry": "0x01ebffa0",
+      "name": "TELEMETRY_GRID_ADD_ROW",
+      "opcode": 11,
+      "size": 6
+    },
+    {
+      "entry": "0x01ebffe0",
+      "name": "UNKNOWN_4",
+      "opcode": 4,
+      "size": 0
+    },
+    {
+      "entry": "0x01ec0020",
+      "name": "UNKNOWN_1",
+      "opcode": 1,
+      "size": 0
+    }
+  ]
+}

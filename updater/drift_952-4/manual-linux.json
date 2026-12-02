@@ -1,0 +1,4 @@
+{
+  "OComponentKind.CHILD_VECTOR_KINDS": "A bitmask of component kinds 5, 7, 20, 21, 22 and 24, not an address. The kinds are the client's own class numbering, carried from 951-4; the 952 interface cache decodes with every component type unchanged.",
+  "ONPC.RENDER_ANIM": "Unchanged from 951-4: 18 of 20 paired reads keep 0x968; the 2 that move by +0x11c0 come from the object at Client+0x19a48, which grew by 0x11c0 in 952 and is not in this table. The same field is unanimous on Windows."
+}

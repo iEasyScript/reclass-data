@@ -1,0 +1,187 @@
+{
+  "OStat.INFO_PTR": {
+    "value": "0x0",
+    "confidence": "MEDIUM",
+    "note": "First member, unchanged from 951-4; every other field of the struct with evidence is unchanged."
+  },
+  "OMiniMenuEntry.TARGET_STRING": {
+    "value": "0x0",
+    "confidence": "MEDIUM",
+    "note": "First member, unchanged from 951-4; every other field of the struct with evidence is unchanged."
+  },
+  "OMiniMenuAction.ACTION_VTABLE": {
+    "value": "0x0",
+    "confidence": "MEDIUM",
+    "note": "First member, unchanged from 951-4; every other field of the struct with evidence is unchanged."
+  },
+  "OInputHandler.SLOT_BEGIN": {
+    "value": "0x0",
+    "confidence": "MEDIUM",
+    "note": "First member, unchanged from 951-4; every other field of the struct with evidence is unchanged."
+  },
+  "OInputState.KEY_NODE_RIGHT": {
+    "value": "0x0",
+    "confidence": "MEDIUM",
+    "note": "First member, unchanged from 951-4; every other field of the struct with evidence is unchanged."
+  },
+  "OClientVarDomain.VAR_ID": {
+    "value": "0x0",
+    "confidence": "MEDIUM",
+    "note": "First member, unchanged from 951-4; every other field of the struct with evidence is unchanged."
+  },
+  "OServerProtTable.ENTRY_OPCODE": {
+    "value": "0x0",
+    "confidence": "MEDIUM",
+    "note": "First member, unchanged from 951-4; every other field of the struct with evidence is unchanged."
+  },
+  "ONPCManager.COORD_BIT_WIDTH": {
+    "value": "0xc0e8",
+    "confidence": "HIGH",
+    "note": "Unchanged from 951-4: the 952-4 REBUILD_NORMAL handler still writes NPCManager+0xc0e8 (only the byte transform of the value changed)."
+  },
+  "ONPCManager.HASH_NODE_KEY": {
+    "value": "0x0",
+    "confidence": "MEDIUM",
+    "note": "First member, unchanged from 951-4; every other field of the struct with evidence is unchanged."
+  },
+  "ONPCManager.RESET_FLAG": {
+    "value": "0xc0e0",
+    "confidence": "HIGH",
+    "note": "Unchanged from 951-4: the 952-4 REBUILD_NORMAL handler still sets NPCManager+0xc0e0."
+  },
+  "OMouseSample.BUTTON": {
+    "value": "0x0",
+    "confidence": "MEDIUM",
+    "note": "First member, unchanged from 951-4; every other field of the struct with evidence is unchanged."
+  },
+  "OHit.TYPE": {
+    "value": "0x0",
+    "confidence": "MEDIUM",
+    "note": "First member, unchanged from 951-4; every other field of the struct with evidence is unchanged."
+  },
+  "OHitmarksAndHeadbars.HIT_CURSOR": {
+    "value": "0x0",
+    "confidence": "MEDIUM",
+    "note": "First member, unchanged from 951-4; every other field of the struct with evidence is unchanged."
+  },
+  "OGraphNode.DIRECTION_X": {
+    "value": "0x0",
+    "confidence": "MEDIUM",
+    "note": "First member, unchanged from 951-4; every other field of the struct with evidence is unchanged."
+  },
+  "OGraphNode.MATRIX_COS": {
+    "value": "0x0",
+    "confidence": "MEDIUM",
+    "note": "First member, unchanged from 951-4; every other field of the struct with evidence is unchanged."
+  },
+  "OInterfaceParent.CHILD_SLOT_HIDDEN_FLAG": {
+    "value": "0x0",
+    "confidence": "MEDIUM",
+    "note": "First member, unchanged from 951-4; every other field of the struct with evidence is unchanged."
+  },
+  "OInterfaceManagerHash.NODE_KEY": {
+    "value": "0x0",
+    "confidence": "MEDIUM",
+    "note": "First member, unchanged from 951-4; every other field of the struct with evidence is unchanged."
+  },
+  "OAnimation.ID": {
+    "value": "0x0",
+    "confidence": "MEDIUM",
+    "note": "First member, unchanged from 951-4; every other field of the struct with evidence is unchanged."
+  },
+  "OTcpConnectionMessage.PROT_OPCODE": {
+    "value": "0x0",
+    "confidence": "MEDIUM",
+    "note": "First member, unchanged from 951-4; every other field of the struct with evidence is unchanged."
+  },
+  "OLoggedInPlayer.OWNER_CLIENT": {
+    "value": "0x0",
+    "confidence": "MEDIUM",
+    "note": "First member, unchanged from 951-4; every other field of the struct with evidence is unchanged."
+  },
+  "OPlayerVarDomain.VAR_ID": {
+    "value": "0x0",
+    "confidence": "MEDIUM",
+    "note": "First member, unchanged from 951-4; every other field of the struct with evidence is unchanged."
+  },
+  "OLocationType.SIZE_Y": {
+    "value": "0x380",
+    "confidence": "MEDIUM",
+    "note": "Unchanged from 951-4: 84 of 90 paired reads keep 0x380; the 6 that move to 0x3c0 read no other LocationType field and belong to other structs."
+  },
+  "OItemStack.ITEM_ID": {
+    "value": "0x0",
+    "confidence": "MEDIUM",
+    "note": "First member, unchanged from 951-4; every other field of the struct with evidence is unchanged."
+  },
+  "OItemStackNode.LEFT": {
+    "value": "0x0",
+    "confidence": "MEDIUM",
+    "note": "First member, unchanged from 951-4; every other field of the struct with evidence is unchanged."
+  },
+  "OSpotAnimManager.VTABLE": {
+    "value": "0x0",
+    "confidence": "MEDIUM",
+    "note": "First member, unchanged from 951-4; every other field of the struct with evidence is unchanged."
+  },
+  "OSpotAnimNode.NEXT": {
+    "value": "0x0",
+    "confidence": "MEDIUM",
+    "note": "First member, unchanged from 951-4; every other field of the struct with evidence is unchanged."
+  },
+  "OMouseProtSender.VTABLE": {
+    "value": "0x0",
+    "confidence": "MEDIUM",
+    "note": "First member, unchanged from 951-4; every other field of the struct with evidence is unchanged."
+  },
+  "OKeyEvent.KEY_ID": {
+    "value": "0x0",
+    "confidence": "MEDIUM",
+    "note": "First member, unchanged from 951-4; every other field of the struct with evidence is unchanged."
+  },
+  "OComponentPage.STATIC_CHILDREN": {
+    "value": "0x0",
+    "confidence": "MEDIUM",
+    "note": "First member, unchanged from 951-4; every other field of the struct with evidence is unchanged."
+  },
+  "OChildSlot.REMOVED": {
+    "value": "0x0",
+    "confidence": "MEDIUM",
+    "note": "First member, unchanged from 951-4; every other field of the struct with evidence is unchanged."
+  },
+  "OStockMarketOffer.STATUS": {
+    "value": "0x0",
+    "confidence": "MEDIUM",
+    "note": "First member, unchanged from 951-4; every other field of the struct with evidence is unchanged."
+  },
+  "OVulkanRenderDevice.PHYSICAL_DEVICE": {
+    "value": "0x420",
+    "confidence": "MEDIUM",
+    "note": "Unchanged from 951-4: 70 of 74 paired reads keep 0x420; the 4 that move by +0x11c0 come from the object at Client+0x19a48, which grew by 0x11c0 in 952 and is not in this table."
+  },
+  "OVulkanRenderDevice.DEVICE": {
+    "value": "0x428",
+    "confidence": "HIGH",
+    "note": "Unchanged from 951-4: 63 of 80 paired reads keep 0x428; the 17 that move by +0x11c0 come from the object at Client+0x19a48, which grew by 0x11c0 in 952 and is not in this table."
+  },
+  "OVulkanSwapchain.HANDLE": {
+    "value": "0x0",
+    "confidence": "MEDIUM",
+    "note": "First member, unchanged from 951-4; every other field of the struct with evidence is unchanged."
+  },
+  "OEventMaskNode.KEY": {
+    "value": "0x0",
+    "confidence": "HIGH",
+    "note": "First member, unchanged from 951-4; every other field of the struct with evidence is unchanged."
+  },
+  "OEventMaskSlot.KEY": {
+    "value": "0x0",
+    "confidence": "HIGH",
+    "note": "First member, unchanged from 951-4; every other field of the struct with evidence is unchanged."
+  },
+  "OPlacement.TYPE_ID": {
+    "value": "0x0",
+    "confidence": "HIGH",
+    "note": "First member, unchanged from 951-4; every other field of the struct with evidence is unchanged."
+  }
+}

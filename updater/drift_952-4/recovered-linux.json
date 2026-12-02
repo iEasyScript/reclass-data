@@ -1,0 +1,6 @@
+{
+ "OFunctions.CLIENT_MAINLOGIC": {"value": "0x1702680", "why": "body changed; 11 of 14 mapped callees are called from here, it moved by +0xb0d0 between paired neighbours at +0xb0d0 and +0xb0c0, the decompiles match at 0.93 and the (Client*, bool) signature is unchanged."},
+ "OFunctions.CLIENTPROT_FLUSHPERTICK": {"value": "0x13d4c80", "why": "body changed; 11 of 13 mapped callees are called from here, both paired neighbours moved by exactly +0xcb20, and the decompiles match at 0.98."},
+ "OFunctions.CLIENTPROT_SENDNATIVEMOUSECLICK": {"value": "0x13c79a0", "why": "body changed with the click packet; it is a virtual method, and the new vtable (moved +0xd170 by data votes) holds it in the same slot, between neighbours whose code is identical; decompiles match at 0.71, one-argument signature unchanged."},
+ "OFunctions.CLIENTPROT_SENDEVENTMOUSECLICK": {"value": "0x13c7bb0", "why": "body changed with the click packet; it is a virtual method, and the new vtable keeps every neighbouring slot on the same functions (each mapped by unique code shape); decompiles match at 0.73 against 0.61 for its sibling, one-argument signature unchanged."}
+}

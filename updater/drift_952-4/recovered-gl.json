@@ -1,0 +1,7 @@
+{
+ "OFunctions.CLIENTPROT_FLUSHPERTICK": {"value": "0x372d30", "symbol": "FLUSHPERTICK", "why": "body changed; the block between paired neighbours at -0x2f0 keeps its function order one for one, and the code here is identical in shape to the Vulkan 952-4 function confirmed by callees (7/8) and decompile (0.98)."},
+ "OFunctions.STATTABLE_UPDATESTAT": {"value": "0x420900", "symbol": "UPDATESTAT", "why": "body changed; both paired neighbours moved by +0xc20, the block keeps its order, and the code here is identical in shape to the Vulkan 952-4 function confirmed by callees (3/3)."},
+ "OFunctions.REBUILD_NORMAL_HANDLER": {"value": "0x355140", "symbol": "REBUILD_NORMAL_HANDLER", "why": "body changed with the packet layout; the block between paired neighbours at -0x370 and -0x3a0 keeps its order, and the code here is identical in shape to the Vulkan 952-4 handler confirmed by callees (14/14)."},
+ "OFunctions.CLIENTPROT_SENDEVENTMOUSECLICK": {"value": "0x373da0", "symbol": "SendEventMouseClick", "why": "body changed with the click packet; the block between paired neighbours at -0x2f0 keeps its order, and the code here is identical in shape to the Vulkan 952-4 function confirmed by decompile."},
+ "OFunctions.CLIENTPROT_SENDNATIVEMOUSECLICK": {"value": "0x3741a0", "symbol": "SENDNATIVEMOUSECLICK", "why": "body changed; the block between paired neighbours at -0x2f0 and -0x330 keeps its order, and the code here is identical in shape to the Vulkan 952-4 function confirmed by decompile (0.91)."}
+}

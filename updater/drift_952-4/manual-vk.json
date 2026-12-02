@@ -1,0 +1,8 @@
+{
+  "ONPCManager.COORD_BIT_WIDTH": "Unchanged from 951-4: the 952-4 REBUILD_NORMAL handler still writes NPCManager+0xc0e8 (only the byte transform of the value changed).",
+  "ONPCManager.RESET_FLAG": "Unchanged from 951-4: the 952-4 REBUILD_NORMAL handler still sets NPCManager+0xc0e0.",
+  "OLocationType.SIZE_Y": "Unchanged from 951-4: 84 of 90 paired reads keep 0x380; the 6 that move to 0x3c0 read no other LocationType field and belong to other structs.",
+  "OVulkanRenderDevice.PHYSICAL_DEVICE": "Unchanged from 951-4: 70 of 74 paired reads keep 0x420; the 4 that move by +0x11c0 come from the object at Client+0x19a48, which grew by 0x11c0 in 952 and is not in this table.",
+  "OVulkanRenderDevice.DEVICE": "Unchanged from 951-4: 63 of 80 paired reads keep 0x428; the 17 that move by +0x11c0 come from the object at Client+0x19a48, which grew by 0x11c0 in 952 and is not in this table.",
+  "OComponentKind.CHILD_VECTOR_KINDS": "A bitmask of component kinds 5, 7, 20, 21, 22 and 24, not an address. The kinds are the client's own class numbering, carried from 951-4; the 952 interface cache decodes with every component type unchanged."
+}
